@@ -1,0 +1,164 @@
+/* General Styles */
+html, body {
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background-color: #f4faffea;
+    margin: 0;
+    padding: 0;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Ensures full viewport height */
+}
+
+/* Header */
+.header {
+    background-color: #fff;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 2px solid #ddd;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ✅ Adjust Logo Size & Alignment */
+.tn-logo {
+    width: 10px;  /* Set width */
+    height: 5px; /* Reduce height */
+    object-fit: contain; /* Ensures it scales properly */
+    display: block;
+    margin: 0 auto; /* Center align */
+}
+
+.header h2 {
+    margin: 5px 0;
+    font-size: 24px;
+    color: #333;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #007bff;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+nav .btn {
+    padding: 5px 12px;
+    font-size: 14px;
+}
+
+/* Layout */
+.container-fluid {
+    padding: 20px;
+    flex: 1; /* Allows the content area to expand */
+}
+
+.row {
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: #fff;
+    padding: 15px;
+    border-right: 2px solid #ddd;
+    min-height: 100vh;
+}
+
+.sidebar h5 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.list-group-item {
+    border: none;
+    padding: 8px 15px;
+    font-size: 14px;
+}
+
+.list-group-item a {
+    text-decoration: none;
+    color: #333;
+    display: flex;
+    align-items: center;
+}
+
+.list-group-item a:hover {
+    color: #007bff;
+}
+
+/* Main Content */
+main {
+    padding: 20px;
+    flex: 1; /* Pushes the footer down */
+}
+
+main h3 {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Latest Corrigendums */
+.latest-corrigendums {
+    margin-bottom: 50px; /* Adds space before footer */
+}
+
+/* Cards */
+.card {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.card-body {
+    padding: 15px;
+}
+
+.table {
+    margin-top: 10px;
+}
+
+
+
+/* Footer Styling */
+footer { 
+    text-align: center;
+    padding: 20px;
+    background: #343a40;
+    color: #fff;
+    font-size: 14px;
+    margin-top: 50px; /* Ensure spacing above footer */
+    border-top: 4px solid #007bff;
+    width: 100%;
+    box-shadow: 0px -3px 5px rgba(0, 0, 0, 0.2);
+}
+
+footer p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+footer a {
+    color: #ffc107;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    color: #ffdd57;
+}

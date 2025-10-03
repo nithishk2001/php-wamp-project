@@ -1,0 +1,72 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+    padding: 30px;
+}
+
+.title {
+    color: #8c4500;
+    font-weight: bold;
+}
+
+.search-box {
+    background: #fff;
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+    box-shadow: 0px 1px 3px rgba(0,0,0,0.1);
+}
+
+.search-box label {
+    margin-right: 10px;
+    color: #d34a00;
+}
+
+.search-box select {
+    padding: 5px 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.tabs {
+    margin: 20px 0;
+}
+
+.tabs button {
+    background-color: #dbe9f4;
+    border: 1px solid #ccc;
+    padding: 7px 12px;
+    margin-right: 5px;
+    font-weight: bold;
+    color: #004580;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.tabs button:hover {
+    background-color: #bcd8f0;
+}
+
+.debarment-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+}
+
+.debarment-table th, .debarment-table td {
+    border: 1px solid #ccc;
+    padding: 8px 10px;
+    text-align: left;
+}
+
+.debarment-table th {
+    background-color: #f4f4f4;
+    color: #8c4500;
+}
+
+.no-records {
+    color: red;
+    text-align: center;
+    font-style: italic;
+}

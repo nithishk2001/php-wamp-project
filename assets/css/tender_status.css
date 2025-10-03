@@ -1,0 +1,126 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+.header {
+    background-color: #993300;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Form Container */
+.container {
+    width: 80%;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Section Headings */
+.section-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #993300;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #993300;
+}
+
+/* Form Grid */
+.form-group {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.form-group label {
+    font-weight: bold;
+    width: 25%;
+}
+
+.form-group select,
+.form-group input {
+    width: 70%;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Date Picker */
+.date-input {
+    display: flex;
+    align-items: center;
+}
+
+.date-input input {
+    flex: 1;
+}
+
+.date-icon {
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+/* Buttons */
+.btn-container {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.btn {
+    padding: 8px 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: #993300;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: #bbb;
+    color: black;
+}
+
+/* Captcha */
+.captcha-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.captcha-container img {
+    border: 1px solid #ccc;
+}
+
+.refresh-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    color: #333;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    background: #993300;
+    color: white;
+    padding: 10px;
+    margin-top: 30px;
+    font-size: 14px;
+}
